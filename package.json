@@ -1,0 +1,10 @@
+{
+  "name": "new-year-fireworks-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "2027 跨年烟花展示：10 到 0 倒数，烟花汇聚成「2027 新年快乐」并缓缓消散。",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}
